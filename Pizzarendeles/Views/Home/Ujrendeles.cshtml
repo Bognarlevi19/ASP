@@ -1,0 +1,43 @@
+﻿@model Pizzarendeles.Models.Pizzaadatok
+@{
+    ViewData["Title"] = "Új rendelés";
+}
+<h5 class="bg-primary text-white text-center m-2 p-2">Új rendelés felvétele</h5>
+<form class="m-2" asp-action="Ujrendeles" method="post">
+    <div asp-validation-summary="All"></div>
+    <div class="form-group">
+        <label class="form-label" asp-for="Nev">Név:</label>
+        <input class="form-control" asp-for="Nev" class="form-label" />
+    </div>
+    <div class="form-group">
+        <label class="form-label" asp-for="Email">Email:</label>
+        <input class="form-control" asp-for="Email" />
+    </div>
+    <div class="form-group">
+        <label class="form-label" asp-for="Pizzatipus">Pizzatípus:</label>
+        <select class="form-control" asp-for="Pizzatipus">
+            <option value="">Kérjük válasszon pizzát!</option>
+            <option value="margarita">Margarita</option>
+            <option value="husimado">Húsimádó</option>
+            <option value="vega">Vegetáriánus</option>
+        </select>
+    </div>
+    <div class="form-group">
+        <label class="form-label" asp-for="Pizzameret">Pizzaméret:</label>
+        <select class="form-control" asp-for="Pizzameret">
+            <option value="">Kérjük válasszon méretet!</option>
+            <option value="kicsi">Kicsi</option>
+            <option value="kozepes">Közepes</option>
+            <option value="nagy">Nagy</option>
+        </select>
+    </div>
+    <div class="form-group">
+        <label class="form-label" asp-for="Extrasajt">Extra sajt:</label>
+        <select class="form-control" asp-for="Extrasajt">
+            <option value="">Kérjük válasszon!</option>
+            <option value="true">Kérek</option>
+            <option value="false">Nem kérek</option>
+        </select>
+    </div>
+    <button class="btn btn-primary mt-3" type="submit">Rendelés elküldése</button>
+</form>

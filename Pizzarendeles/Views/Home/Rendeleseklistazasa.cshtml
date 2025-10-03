@@ -1,0 +1,32 @@
+﻿@model IEnumerable<Pizzarendeles.Models.Pizzaadatok>
+@{
+    ViewData["Title"] = "Rendelések";
+}
+<div class="text-center p-2">
+    <h2>Rendelések:</h2>
+    <table class="table table-bordered table-striped">
+        <thead>
+            <tr>
+                <th>Név</th>
+                <th>Email</th>
+                <th>Pizzatípus</th>
+                <th>Pizzaméret</th>
+                <th>Kér-e extra sajtot</th>
+                @* <th>WillAttend</th> *@
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (Pizzarendeles.Models.Pizzaadatok pa in Model)
+            {
+                <tr>
+                    <td>@pa.Nev</td>
+                    <td>@pa.Email</td>
+                    <td>@pa.Pizzatipus</td>
+                    <td>@pa.Pizzameret</td>
+                    <td>@pa.Extrasajt</td>
+                    @* <td>@gr.WillAttend</td> *@
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

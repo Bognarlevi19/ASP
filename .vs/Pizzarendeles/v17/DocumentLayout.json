@@ -1,0 +1,177 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\13.A\\Bognar Levente\\Pizzarendeles\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{56C81CBE-EE6D-4BFF-A855-644C95A885A6}|Pizzarendeles\\Pizzarendeles.csproj|d:\\13.a\\bognar levente\\pizzarendeles\\pizzarendeles\\views\\home\\rendeleseklistazasa.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{56C81CBE-EE6D-4BFF-A855-644C95A885A6}|Pizzarendeles\\Pizzarendeles.csproj|solutionrelative:pizzarendeles\\views\\home\\rendeleseklistazasa.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56C81CBE-EE6D-4BFF-A855-644C95A885A6}|Pizzarendeles\\Pizzarendeles.csproj|d:\\13.a\\bognar levente\\pizzarendeles\\pizzarendeles\\models\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56C81CBE-EE6D-4BFF-A855-644C95A885A6}|Pizzarendeles\\Pizzarendeles.csproj|solutionrelative:pizzarendeles\\models\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56C81CBE-EE6D-4BFF-A855-644C95A885A6}|Pizzarendeles\\Pizzarendeles.csproj|d:\\13.a\\bognar levente\\pizzarendeles\\pizzarendeles\\models\\pizzaadatok.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56C81CBE-EE6D-4BFF-A855-644C95A885A6}|Pizzarendeles\\Pizzarendeles.csproj|solutionrelative:pizzarendeles\\models\\pizzaadatok.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56C81CBE-EE6D-4BFF-A855-644C95A885A6}|Pizzarendeles\\Pizzarendeles.csproj|d:\\13.a\\bognar levente\\pizzarendeles\\pizzarendeles\\views\\home\\koszonooldal.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{56C81CBE-EE6D-4BFF-A855-644C95A885A6}|Pizzarendeles\\Pizzarendeles.csproj|solutionrelative:pizzarendeles\\views\\home\\koszonooldal.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56C81CBE-EE6D-4BFF-A855-644C95A885A6}|Pizzarendeles\\Pizzarendeles.csproj|d:\\13.a\\bognar levente\\pizzarendeles\\pizzarendeles\\views\\home\\ujrendeles.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{56C81CBE-EE6D-4BFF-A855-644C95A885A6}|Pizzarendeles\\Pizzarendeles.csproj|solutionrelative:pizzarendeles\\views\\home\\ujrendeles.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56C81CBE-EE6D-4BFF-A855-644C95A885A6}|Pizzarendeles\\Pizzarendeles.csproj|d:\\13.a\\bognar levente\\pizzarendeles\\pizzarendeles\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56C81CBE-EE6D-4BFF-A855-644C95A885A6}|Pizzarendeles\\Pizzarendeles.csproj|solutionrelative:pizzarendeles\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56C81CBE-EE6D-4BFF-A855-644C95A885A6}|Pizzarendeles\\Pizzarendeles.csproj|d:\\13.a\\bognar levente\\pizzarendeles\\pizzarendeles\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{56C81CBE-EE6D-4BFF-A855-644C95A885A6}|Pizzarendeles\\Pizzarendeles.csproj|solutionrelative:pizzarendeles\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56C81CBE-EE6D-4BFF-A855-644C95A885A6}|Pizzarendeles\\Pizzarendeles.csproj|d:\\13.a\\bognar levente\\pizzarendeles\\pizzarendeles\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{56C81CBE-EE6D-4BFF-A855-644C95A885A6}|Pizzarendeles\\Pizzarendeles.csproj|solutionrelative:pizzarendeles\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56C81CBE-EE6D-4BFF-A855-644C95A885A6}|Pizzarendeles\\Pizzarendeles.csproj|d:\\13.a\\bognar levente\\pizzarendeles\\pizzarendeles\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{56C81CBE-EE6D-4BFF-A855-644C95A885A6}|Pizzarendeles\\Pizzarendeles.csproj|solutionrelative:pizzarendeles\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\13.A\\Bognar Levente\\Pizzarendeles\\Pizzarendeles\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Pizzarendeles\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\13.A\\Bognar Levente\\Pizzarendeles\\Pizzarendeles\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Pizzarendeles\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-30T09:04:05.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Rendeleseklistazasa.cshtml",
+              "DocumentMoniker": "D:\\13.A\\Bognar Levente\\Pizzarendeles\\Pizzarendeles\\Views\\Home\\Rendeleseklistazasa.cshtml",
+              "RelativeDocumentMoniker": "Pizzarendeles\\Views\\Home\\Rendeleseklistazasa.cshtml",
+              "ToolTip": "D:\\13.A\\Bognar Levente\\Pizzarendeles\\Pizzarendeles\\Views\\Home\\Rendeleseklistazasa.cshtml",
+              "RelativeToolTip": "Pizzarendeles\\Views\\Home\\Rendeleseklistazasa.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T08:51:08.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Koszonooldal.cshtml",
+              "DocumentMoniker": "D:\\13.A\\Bognar Levente\\Pizzarendeles\\Pizzarendeles\\Views\\Home\\Koszonooldal.cshtml",
+              "RelativeDocumentMoniker": "Pizzarendeles\\Views\\Home\\Koszonooldal.cshtml",
+              "ToolTip": "D:\\13.A\\Bognar Levente\\Pizzarendeles\\Pizzarendeles\\Views\\Home\\Koszonooldal.cshtml",
+              "RelativeToolTip": "Pizzarendeles\\Views\\Home\\Koszonooldal.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T08:48:36.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "D:\\13.A\\Bognar Levente\\Pizzarendeles\\Pizzarendeles\\Models\\Repository.cs",
+              "RelativeDocumentMoniker": "Pizzarendeles\\Models\\Repository.cs",
+              "ToolTip": "D:\\13.A\\Bognar Levente\\Pizzarendeles\\Pizzarendeles\\Models\\Repository.cs",
+              "RelativeToolTip": "Pizzarendeles\\Models\\Repository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T08:29:38.19Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Pizzaadatok.cs",
+              "DocumentMoniker": "D:\\13.A\\Bognar Levente\\Pizzarendeles\\Pizzarendeles\\Models\\Pizzaadatok.cs",
+              "RelativeDocumentMoniker": "Pizzarendeles\\Models\\Pizzaadatok.cs",
+              "ToolTip": "D:\\13.A\\Bognar Levente\\Pizzarendeles\\Pizzarendeles\\Models\\Pizzaadatok.cs",
+              "RelativeToolTip": "Pizzarendeles\\Models\\Pizzaadatok.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T08:25:10.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Ujrendeles.cshtml",
+              "DocumentMoniker": "D:\\13.A\\Bognar Levente\\Pizzarendeles\\Pizzarendeles\\Views\\Home\\Ujrendeles.cshtml",
+              "RelativeDocumentMoniker": "Pizzarendeles\\Views\\Home\\Ujrendeles.cshtml",
+              "ToolTip": "D:\\13.A\\Bognar Levente\\Pizzarendeles\\Pizzarendeles\\Views\\Home\\Ujrendeles.cshtml",
+              "RelativeToolTip": "Pizzarendeles\\Views\\Home\\Ujrendeles.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T08:21:34.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\13.A\\Bognar Levente\\Pizzarendeles\\Pizzarendeles\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Pizzarendeles\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\13.A\\Bognar Levente\\Pizzarendeles\\Pizzarendeles\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Pizzarendeles\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowCAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T08:16:51.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\13.A\\Bognar Levente\\Pizzarendeles\\Pizzarendeles\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Pizzarendeles\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\13.A\\Bognar Levente\\Pizzarendeles\\Pizzarendeles\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Pizzarendeles\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB0AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T08:40:16.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\13.A\\Bognar Levente\\Pizzarendeles\\Pizzarendeles\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pizzarendeles\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\13.A\\Bognar Levente\\Pizzarendeles\\Pizzarendeles\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Pizzarendeles\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T08:13:20.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

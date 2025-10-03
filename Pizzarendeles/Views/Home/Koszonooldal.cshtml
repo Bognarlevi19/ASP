@@ -1,0 +1,8 @@
+﻿@model Pizzarendeles.Models.Pizzaadatok
+@{
+    ViewData["Title"] = "Köszönjük a rendelését";
+}
+<div class="text-center">
+    <h1>Köszönjük a rendelését, @Model.Nev</h1>
+    <div><a class="btn btn-primary" asp-controller="Home" asp-action="Rendeleseklistazasa">Rendelések</a></div>
+</div>
